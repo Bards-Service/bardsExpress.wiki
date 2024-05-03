@@ -1,1 +1,1 @@
-[Автор: Луговой Филипп](https://github.com/iphilka)
+[Лид проекта: Луговой Филипп](https://github.com/iphilka)
