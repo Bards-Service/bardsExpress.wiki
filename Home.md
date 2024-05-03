@@ -1,1 +1,1 @@
-Welcome to the bardsExpress wiki!
+[Создание/изменение моделей](https://github.com/Bards-Service/bardsExpress.wiki.git)
